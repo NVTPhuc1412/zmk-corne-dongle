@@ -92,14 +92,6 @@
             ccw-binding = <&kp C_VOL_DN>;
         };
 
-        rsr_ud: rsr_ud {
-            compatible = "zmk,behavior-runtime-sensor-rotate";
-            #sensor-binding-cells = <0>;
-            tap-ms = <5>;
-            cw-binding = <&kp U>;
-            ccw-binding = <&kp D>;
-        };
-
         rsr_ab: rsr_ab {
             compatible = "zmk,behavior-runtime-sensor-rotate";
             #sensor-binding-cells = <0>;
@@ -121,11 +113,13 @@
         bindings = <&rgb_ug RGB_BRI>, <&rgb_ug RGB_BRD>;
     };
 
+    // Mouse scroll on the left encoder (runtime-editable per layer in DYA Studio).
     scroll_encoder: scroll_encoder {
-        compatible = "zmk,behavior-sensor-rotate";
+        compatible = "zmk,behavior-runtime-sensor-rotate";
         #sensor-binding-cells = <0>;
-        bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
         tap-ms = <100>;
+        cw-binding = <&msc SCRL_DOWN>;
+        ccw-binding = <&msc SCRL_UP>;
     };
 
     // Combos as DYA Studio runtime-combo defaults: active right after flashing,
@@ -207,7 +201,7 @@
 &trans  &kp PRINTSCREEN  &kp BSPC  &kp INS   &kp DEL    &kp PG_DN  &trans            &trans          &msc SCRL_DOWN  &mkp LCLK       &mkp MCLK       &mkp RCLK        &trans             &trans
                                    &trans    &trans     &trans                                       &trans          &kp RSHFT       &kp RIGHT_ALT
             >;
-            sensor-bindings = <&rsr_ud &rsr_trans>;
+            sensor-bindings = <&scroll_encoder &rsr_trans>;
         };
 
         mouse_state_layer {
