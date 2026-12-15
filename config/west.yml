@@ -10,6 +10,8 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: tokyo2006
       url-base: https://github.com/tokyo2006
+    - name: eswai
+      url-base: https://github.com/eswai
   projects:
     - name: zmk
       remote: cormoran
@@ -64,5 +66,11 @@ manifest:
     # 4.1 / LVGL 9 port of the dongle status screen (central-side OLED).
     - name: zmk-dongle-display
       remote: tokyo2006
+
+    # ---- Japanese input ----
+    # Naginata-shiki kana layout (&ng behavior). Built on the central (dongle) only.
+    - name: zmk-naginata
+      remote: eswai
+      revision: main
   self:
     path: config
