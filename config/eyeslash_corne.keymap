@@ -149,10 +149,10 @@
         default_layer {
             display-name = "COLEMAK";
             bindings = <
-&kp ESC    &kp Q  &kp W  &kp F         &kp P  &kp B                                &kp UP                &kp J        &kp L  &kp U         &kp Y    &kp SEMICOLON  &kp BACKSPACE
-&kp TAB    &kp A  &kp R  &kp S         &kp T  &kp G                      &kp LEFT  &kp ENTER  &kp RIGHT  &kp M        &kp N  &kp E         &kp I    &kp O          &kp SQT
-&kp LCTRL  &kp Z  &kp X  &kp C         &kp D  &kp V        &kp C_MUTE              &kp DOWN              &kp K        &kp H  &kp COMMA     &kp DOT  &kp FSLH       &kp NON_US_BACKSLASH
-                         &kp LEFT_ALT  &td0   &lt 4 SPACE                                                &lt 3 ENTER  &mo 2  &kp LEFT_WIN
+&kp ESC         &kp Q  &kp W  &kp F         &kp P  &kp B                                &kp UP                &kp J        &kp L  &kp U         &kp Y    &kp SEMICOLON  &kp BACKSPACE
+&mt LSHIFT TAB  &kp A  &kp R  &kp S         &kp T  &kp G                      &kp LEFT  &kp ENTER  &kp RIGHT  &kp M        &kp N  &kp E         &kp I    &kp O          &kp SQT
+&kp LCTRL       &kp Z  &kp X  &kp C         &kp D  &kp V        &kp C_MUTE              &kp DOWN              &kp K        &kp H  &kp COMMA     &kp DOT  &kp FSLH       &kp BACKSLASH
+                         &kp LEFT_WIN  &td0   &lt 4 SPACE                                                &lt 3 ENTER  &mo 2  &kp RIGHT_ALT
             >;
             sensor-bindings = <&rsr_vol &rsr_trans>;
         };
@@ -160,10 +160,10 @@
         japanese_layer {
             display-name = "NAGINATA";
             bindings = <
-&kp ESCAPE        &ng Q  &ng W  &ng E     &ng R  &ng T                                    &mmv MOVE_UP                     &ng Y      &ng U  &ng I         &ng O    &ng P      &kp BACKSPACE
-&kp INT_MUHENKAN  &ng A  &ng S  &ng D     &ng F  &ng G                    &mmv MOVE_LEFT  &mkp LCLK       &mmv MOVE_RIGHT  &ng H      &ng J  &ng K         &ng L    &ng SEMI   &kp INT_HENKAN
-&kp LCTRL         &ng Z  &ng X  &ng C     &ng V  &ng B      &kp C_MUTE                    &mmv MOVE_DOWN                   &ng N      &ng M  &ng COMMA     &ng DOT  &ng SLASH  &kp DEL
-                                &tog_ime  &td0   &ng SPACE                                                                 &ng ENTER  &mo 2  &kp LEFT_WIN
+&kp ESCAPE        &ng Q  &ng W  &ng E     &ng R  &ng T                            &kp UP                &ng Y      &ng U  &ng I         &ng O    &ng P      &kp BACKSPACE
+&kp INT_MUHENKAN  &ng A  &ng S  &ng D     &ng F  &ng G                  &kp LEFT  &kp ENTER  &kp RIGHT  &ng H      &ng J  &ng K         &ng L    &ng SEMI   &kp INT_HENKAN
+&kp LCTRL         &ng Z  &ng X  &ng C     &ng V  &ng B      &kp C_MUTE            &kp DOWN              &ng N      &ng M  &ng COMMA     &ng DOT  &ng SLASH  &kp DEL
+                                &tog_ime  &td0   &ng SPACE                                              &ng ENTER  &mo 2  &kp LEFT_WIN
             >;
             sensor-bindings = <&rsr_vol &rsr_trans>;
         };
@@ -171,10 +171,10 @@
         raise_layer {
             display-name = "NUM&SYMBOL";
             bindings = <
-&kp GRAVE  &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp ASTERISK  &kp EXCLAMATION  &kp PERCENT                            &mmv MOVE_UP                     &kp DOLLAR     &kp KP_N7        &kp KP_N8       &kp KP_N9  &kp PIPE   &trans
-&kp TILDE  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp EQUAL     &kp MINUS        &kp AT_SIGN            &mmv MOVE_LEFT  &mkp LCLK       &mmv MOVE_RIGHT  &kp HASH       &kp KP_N4        &kp KP_N5       &kp KP_N6  &kp KP_N0  &trans
-&trans     &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp PLUS      &kp UNDERSCORE   &kp CARET    &trans                    &mmv MOVE_DOWN                   &kp AMPERSAND  &kp KP_NUMBER_1  &kp KP_N2       &kp KP_N3  &trans     &trans
-                                                        &trans        &trans           &trans                                                                  &trans         &trans           &kp KP_NUMLOCK
+&kp GRAVE  &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp ASTERISK  &kp EXCLAMATION  &kp PERCENT                  &trans          &kp DOLLAR     &kp N7  &kp N8  &kp N9  &kp PIPE  &trans
+&kp TILDE  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp EQUAL     &kp MINUS        &kp AT_SIGN          &trans  &trans  &trans  &kp HASH       &kp N4  &kp N5  &kp N6  &kp N0    &trans
+&trans     &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp PLUS      &kp UNDERSCORE   &kp CARET    &trans          &trans          &kp AMPERSAND  &kp N1  &kp N2  &kp N3  &trans    &trans
+                                                        &trans        &trans           &trans                                       &trans         &trans  &trans
             >;
             sensor-bindings = <&rsr_vol &rsr_trans>;
         };
@@ -193,10 +193,10 @@
         deep_layer {
             display-name = "NAVIGATION";
             bindings = <
-&trans  &trans           &kp HOME  &kp UP    &kp END    &trans                       &trans          &trans          &mkp MB4        &mmv MOVE_UP    &mkp MB5         &trans             &trans
-&tog 5  &kp ENTER        &kp LEFT  &kp DOWN  &kp RIGHT  &kp PG_UP            &trans  &trans  &trans  &msc SCRL_UP    &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &kp RIGHT_CONTROL  &tog 5
-&trans  &kp PRINTSCREEN  &kp BSPC  &kp INS   &kp DEL    &kp PG_DN  &trans            &trans          &msc SCRL_DOWN  &mkp LCLK       &mkp MCLK       &mkp RCLK        &trans             &trans
-                                   &trans    &trans     &trans                                       &trans          &kp RSHFT       &kp RIGHT_ALT
+&trans        &trans           &kp HOME  &kp UP        &kp END    &trans                     &trans          &trans          &mkp MB4        &mmv MOVE_UP    &mkp MB5         &trans             &trans
+&tog 5        &kp ENTER        &kp LEFT  &kp DOWN      &kp RIGHT  &kp PG_UP          &trans  &trans  &trans  &msc SCRL_UP    &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &kp RIGHT_CONTROL  &tog 5
+&kp LEFT_WIN  &kp PRINTSCREEN  &kp BSPC  &kp INS       &kp DEL    &kp PG_DN  &trans          &trans          &msc SCRL_DOWN  &mkp LCLK       &mkp MCLK       &mkp RCLK        &kp RIGHT_ALT      &trans
+                                         &kp LEFT_ALT  &trans     &trans                                     &trans          &kp RSHFT       &kp RIGHT_WIN
             >;
             sensor-bindings = <&scroll_encoder &rsr_trans>;
         };
