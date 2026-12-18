@@ -344,9 +344,9 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
 combos:
-- p: [42, 47]
+- p: [28, 0, 12]
   k: '&to_ng'
   l: [COLEMAK]
-- p: [42, 47]
+- p: [28, 0, 12]
   k: '&to_colemak'
   l: [NAGINATA]
